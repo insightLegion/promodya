@@ -6,7 +6,7 @@ import { useEstimator, surveyTypeOptions, terrainOptions, deliverableOptions, in
 import { useQuote } from '../../lib/useQuote';
 import { sendEstimateToWhatsApp, sendQuoteToWhatsApp, sendContactToWhatsApp } from '../../lib/whatsapp';
 
-const serif = { fontFamily: 'Fraunces, Georgia, serif', fontStyle: 'italic' as const, fontWeight: 400 };
+const serif = { fontFamily: 'Barlow, "Helvetica Neue", Arial, sans-serif', fontWeight: 700, letterSpacing: '-0.01em' };
 const glass = 'bg-[#1f262d] border border-white/10 shadow-[0_20px_60px_rgba(0,0,0,.45)]';
 const accent = '#e8732a';
 const servicePhotos = [photos.droneDark, photos.droneForest, photos.forestFloor, photos.airport, photos.valley, photos.map, photos.powerLines, photos.blueprint];
@@ -51,7 +51,7 @@ export default function Page() {
   const scroll = (dir: number) => rail.current?.scrollBy({ left: dir * 300, behavior: 'smooth' });
 
   return (
-    <div className="bg-[#161b20] text-[#ece7df] min-h-screen" style={{ fontFamily: 'Inter, system-ui, sans-serif' }}>
+    <div className="bg-[#161b20] text-[#ece7df] min-h-screen" style={{ fontFamily: '"IBM Plex Sans", system-ui, sans-serif' }}>
       {/* Nav */}
       <header className="absolute top-0 inset-x-0 z-40">
         <div className="max-w-7xl mx-auto px-5 h-20 flex items-center justify-between gap-4">

@@ -18,14 +18,14 @@ shorter time-to-first-CTA.
 | bg | #161b20 (page), solid panels #1f262d with 1 px rgba(255,255,255,.10) border and a deep drop shadow; no blur, no glow |
 | ink | #ece7df warm off-white, #9aa3ad muted |
 | accent | #e8732a survey-flag orange for buttons, eyebrows and active states; #d9a441 brass for ratings |
-| display font | Fraunces 400/600 italic for headlines, 52–80 px |
-| body font | Inter 400/500/600 |
+| display font | Barlow 700, upright, tracking -0.01em, 48–72 px |
+| body font | IBM Plex Sans 400/500/600 |
 | radius | 16–20 px panels, 12 px cards, 999 pills |
 
 ## Layout and section order
 
 1. **Navbar** (transparent over hero): logo, links, search icon, "EN", teal "Plan a survey" pill.
-2. **Hero** (100vh): photos.powerLines (sunset over transmission lines) full-bleed with dark gradient. Left: eyebrow "THE SITE IS WAITING" with an orange line, headline "Surveys That Hold Up In Court." (Fraunces), sub, two CTAs ("Explore services" orange, "Call +91 94751 17744" outline). Right: glass **quote panel** = the estimator, compact: tabs DGPS / Drone / Cadastral / Forest, "From" location field, acres field, terrain select, dates-style row showing days and rupees, orange "Send to WhatsApp" button.
+2. **Hero** (100vh): photos.powerLines (sunset over transmission lines) full-bleed with dark gradient. Left: eyebrow "THE SITE IS WAITING" with an orange line, headline "Surveys That Hold Up In Court." (Barlow), sub, two CTAs ("Explore services" orange, "Call +91 94751 17744" outline). Right: glass **quote panel** = the estimator, compact: tabs DGPS / Drone / Cadastral / Forest, "From" location field, acres field, terrain select, dates-style row showing days and rupees, orange "Send to WhatsApp" button.
 3. **Popular services** row under hero: horizontal card carousel (6 cards with photo, title, accuracy badge like a rating ⭐ 4.8).
 4. **Four badges**: Govt. contractor, 24/7 field support, BLRO compliant, DGCA pilots. In a glass bar.
 5. **Stats** row: 10+, ±8 mm, 1.2 cm, 24 h.
